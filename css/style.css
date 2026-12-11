@@ -1,0 +1,62 @@
+.inicio {
+    height: 550px;
+    border: none;
+    border-radius: 0;
+}
+
+
+.card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.card-img-overlay {
+    background: linear-gradient(
+        to top,
+        rgba(0, 0, 0, 0.7),
+        transparent
+    );
+
+    padding: 40px 8%;
+}
+
+
+.card-title {
+    font-size: 30px;
+    font-weight: normal;
+}
+
+
+.card-text {
+    max-width: 350px;
+    font-size: 13px;
+}
+
+
+.btn {
+    border-radius: 0;
+    width: 170px;
+}
+
+
+@media (max-width: 767px) {
+
+    .inicio {
+        height: 600px;
+    }
+
+    .card-img-overlay {
+        padding: 25px;
+    }
+
+    .card-title {
+        font-size: 25px;
+    }
+
+    .card-text {
+        font-size: 12px;
+    }
+
+}
